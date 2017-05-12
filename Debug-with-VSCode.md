@@ -20,7 +20,7 @@ The following file allows you to debug the application using the `docker-compose
     "name": "Client",
     "type": "chrome",
     "request": "launch",
-    "url": "IP_ADDRESS:3001",
+    "url": "http://IP_ADDRESS:3001",
     "webRoot": "${workspaceRoot}/src",
     "userDataDir": "${workspaceRoot}/.vscode/chrome",
     "sourceMapPathOverrides": {
